@@ -4,9 +4,16 @@
 
 # Guillermo Estefan Puello
 
-**Full Stack Developer Sr. QA Sr. BI Analista Sr. Team Leader**
+**Full Stack Developer Sr. | Applied AI & Agentic Systems Engineer |
+QA Sr. | Ciberseguridad Semi-Senior | BI Sr.**
 
-Diseño arquitectura de software, construyo productos digitales de punta a punta y lidero su ejecución técnica. dirijo una software house en Santo Domingo, República Dominicana.
+Senior Full Stack Dev especializado en la ingeniería y despliegue de
+productos SaaS, aplicaciones web y móviles de extremo a extremo.
+Cuento con dominio completo del ciclo de vida del software,
+garantizando calidad en cada etapa: diseño de arquitectura, desarrollo
+backend/frontend, gestión de datos, CI/CD y observabilidad. Potencio
+estos sistemas integrando soluciones de IA aplicada y flujos agénticos
+con estricto control de riesgos y resultados medibles.
 
 ---
 
