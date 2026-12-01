@@ -36,7 +36,8 @@
 
 <g opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.2358" calcMode="discrete" dur="12.72s" repeatCount="indefinite"/>
 <text x="60" y="207" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="23" font-weight="700" fill="#10b981">&gt;</text>
-<text x="86" y="207" textLength="673.2" lengthAdjust="spacingAndGlyphs" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="23" fill="#e5e5e5" clip-path="url(#r0)">Full Stack Developer Sr. · QA Sr. · BI Analista Sr.</text>
+<text x="86" y="207" textLength="673.2" lengthAdjust="spacingAndGlyphs" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="23" fill="#e5e5e5" clip-path="url(#r0)">Full Stack Developer Sr. | Applied AI & Agentic Systems Engineer |
+QA Sr. | Ciberseguridad Semi-Senior | BI Sr.</text>
 <rect y="186" width="12" height="26" fill="#10b981">
   <animate attributeName="x" values="86;99.2;112.4;125.6;138.8;152.0;165.2;178.4;191.6;204.8;218.0;231.2;244.4;257.6;270.8;284.0;297.2;310.4;323.6;336.8;350.0;363.2;376.4;389.6;402.8;416.0;429.2;442.4;455.6;468.8;482.0;495.2;508.4;521.6;534.8;548.0;561.2;574.4;587.6;600.8;614.0;627.2;640.4;653.6;666.8;680.0;693.2;706.4;719.6;732.8;746.0;759.2" keyTimes="0.0000;0.2358;0.2410;0.2461;0.2512;0.2563;0.2614;0.2665;0.2716;0.2767;0.2818;0.2869;0.2921;0.2972;0.3023;0.3074;0.3125;0.3176;0.3227;0.3278;0.3329;0.3381;0.3432;0.3483;0.3534;0.3585;0.3636;0.3687;0.3738;0.3789;0.3840;0.3892;0.3943;0.3994;0.4045;0.4096;0.4147;0.4198;0.4249;0.4300;0.4351;0.4403;0.4454;0.4505;0.4556;0.4607;0.4658;0.4709;0.4760;0.4811;0.4862;0.4914" calcMode="discrete" dur="12.72s" repeatCount="indefinite"/>
   <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
