@@ -19,11 +19,11 @@ con estricto control de riesgos y resultados medibles.
 
 ## En números
 
-| <!--contribs-->1,024<!--/contribs--> | 86 | 33 | 500 h |
+| <!--contribs-->1,026<!--/contribs--> | 86 | 33 | 500 h |
 | :---: | :---: | :---: | :---: |
 | contribuciones en los últimos 12 meses | sesiones de desarrollo | módulos en producción | invertidas en Shepherd Platform |
 
-Contribuciones según el gráfico de este perfil, actualizadas automáticamente el <!--fecha-->5 de diciembre de 2026<!--/fecha-->. Sesiones, módulos y horas corresponden a [Shepherd Platform](https://www.shepherdplatform.church).
+Contribuciones según el gráfico de este perfil, actualizadas automáticamente el <!--fecha-->6 de diciembre de 2026<!--/fecha-->. Sesiones, módulos y horas corresponden a [Shepherd Platform](https://www.shepherdplatform.church).
 
 ---
 
