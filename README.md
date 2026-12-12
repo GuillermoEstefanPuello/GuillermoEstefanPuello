@@ -23,7 +23,7 @@ con estricto control de riesgos y resultados medibles.
 | :---: | :---: | :---: | :---: |
 | contribuciones en los últimos 12 meses | sesiones de desarrollo | módulos en producción | invertidas en Shepherd Platform |
 
-Contribuciones según el gráfico de este perfil, actualizadas automáticamente el <!--fecha-->10 de diciembre de 2026<!--/fecha-->. Sesiones, módulos y horas corresponden a [Shepherd Platform](https://www.shepherdplatform.church).
+Contribuciones según el gráfico de este perfil, actualizadas automáticamente el <!--fecha-->11 de diciembre de 2026<!--/fecha-->. Sesiones, módulos y horas corresponden a [Shepherd Platform](https://www.shepherdplatform.church).
 
 ---
 
